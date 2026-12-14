@@ -1,0 +1,14 @@
+[
+  {
+    "modid": "aimdrag",
+    "name": "AimDrag",
+    "description": "准心对准其他玩家时临时降低鼠标灵敏度，移开后恢复。仅客户端。",
+    "version": "1.0.0",
+    "mcversion": "1.8.9",
+    "authorList": ["SanWeiZb"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
